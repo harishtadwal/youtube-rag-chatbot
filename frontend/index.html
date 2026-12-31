@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>YouTube AI Tutor</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h2>YouTube AI Tutor</h2>
+        <p>Learn anything from YouTube videos</p>
+    </header>
+
+
+    <!-- Main application -->
+    <main class="container">
+
+        <!-- Left section: Video -->
+        <section class="video-section">
+
+            <h3>Video Learning</h3>
+
+            <div class="url-box">
+
+                <input
+                    type="text"
+                    id="videoUrl"
+                    placeholder="Paste YouTube video URL"
+                >
+
+                <button id="loadVideoBtn">
+                    Load Video
+                </button>
+
+            </div>
+
+            <div class="video-container">
+
+                <iframe
+                    id="youtubePlayer"
+                    src=""
+                    title="YouTube video player"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+            <button id="processVideoBtn" disabled>
+                Process Video
+            </button>
+
+            <p id="videoStatus">
+                Enter a YouTube URL to get started.
+            </p>
+
+        </section>
+
+
+        <!-- Right section: Chat -->
+        <section class="chat-section">
+
+            <h3>Ask Your AI Tutor</h3>
+
+            <div id="chatMessages" class="chat-messages">
+
+                <div class="bot-message">
+                    Hello! Load and process a video,
+                    then ask me questions about it.
+                </div>
+
+            </div>
+
+            <div class="chat-input">
+
+                <input
+                    type="text"
+                    id="questionInput"
+                    placeholder="Ask something about the video..."
+                    disabled
+                >
+
+                <button id="sendBtn" disabled>
+                    Send
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
