@@ -58,3 +58,10 @@ dist/
 .pytest_cache/
 .coverage
 htmlcov/
+
+
+data/transcripts/
+data/chroma_db/
+
+.vscode/
+.idea/
